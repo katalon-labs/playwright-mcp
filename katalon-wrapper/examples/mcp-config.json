@@ -1,0 +1,11 @@
+{
+  "mcpServers": {
+    "playwright-katalon": {
+      "command": "node",
+      "args": [
+        "/absolute/path/to/playwright-mcp/katalon-wrapper/cli.js"
+      ],
+      "comment": "Replace /absolute/path/to/ with your actual path"
+    }
+  }
+}
